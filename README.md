@@ -1,0 +1,2 @@
+# reflexi-n-sobre-capacidad-de-pensamiento-anal-tico-propio-personales-de-los-j-venes-
+la adolescencia es una etapa muy fuerte con muchas dificultades especialmente en la actualidad con la fragilidad de los chamos de ahora ya que ellos son sumamente dependiente de equipos telefónicos capaces de consumirle la capacidad de pensar por si mismos y depender de algo que piensen por ellos y les resuelva su problema sin capacidad de solucion
